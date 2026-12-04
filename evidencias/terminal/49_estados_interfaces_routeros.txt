@@ -1,0 +1,47 @@
+R1 · nombre, running y disabled según RouterOS
+ether1|true|false
+ether2|true|false
+ether3|true|false
+ether4|false|false
+ether5|false|false
+ether6|false|false
+ether7|false|false
+ether8|false|false
+lo|true|false
+Flags: R - RUNNING
+Columns: NAME, TYPE, ACTUAL-MTU, MAC-ADDRESS
+#   NAME    TYPE      ACTUAL-MTU  MAC-ADDRESS      
+0 R ether1  ether           1500  0C:17:73:54:00:00
+1 R ether2  ether           1500  0C:17:73:54:00:01
+2 R ether3  ether           1500  0C:17:73:54:00:02
+3   ether4  ether           1500  0C:17:73:54:00:03
+4   ether5  ether           1500  0C:17:73:54:00:04
+5   ether6  ether           1500  0C:17:73:54:00:05
+6   ether7  ether           1500  0C:17:73:54:00:06
+7   ether8  ether           1500  0C:17:73:54:00:07
+8 R lo      loopback       65536  00:00:00:00:00:00
+SW1 · nombre, running y disabled según RouterOS
+ether1|true|false
+ether2|true|false
+ether3|true|false
+ether4|true|false
+ether5|false|false
+ether6|false|false
+ether7|false|false
+ether8|false|false
+bridge-lan|true|false
+lo|true|false
+Flags: R - RUNNING; S - SLAVE
+Columns: NAME, TYPE, ACTUAL-MTU, L2MTU, MAC-ADDRESS
+#    NAME        TYPE      ACTUAL-MTU  L2MTU  MAC-ADDRESS      
+0 R  ether1      ether           1500         0C:CF:F7:B2:00:00
+1 RS ether2      ether           1500         0C:CF:F7:B2:00:01
+2 RS ether3      ether           1500         0C:CF:F7:B2:00:02
+3 RS ether4      ether           1500         0C:CF:F7:B2:00:03
+4    ether5      ether           1500         0C:CF:F7:B2:00:04
+5    ether6      ether           1500         0C:CF:F7:B2:00:05
+6    ether7      ether           1500         0C:CF:F7:B2:00:06
+7    ether8      ether           1500         0C:CF:F7:B2:00:07
+;;; Bridge de red LAN
+8 R  bridge-lan  bridge          1500  65535  0C:CF:F7:B2:00:02
+9 R  lo          loopback       65536         00:00:00:00:00:00

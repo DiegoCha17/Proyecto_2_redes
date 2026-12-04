@@ -1,0 +1,68 @@
+R1 10.60.30.202 · SSH autenticado por gns3tap0
+identidad
+R1-MikroTik
+version
+7.22.1 (stable)
+direcciones
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC; S - SLAVE 
+ 0     ;;; Gestion
+       address=10.60.30.202/24 network=10.60.30.0 interface=ether1 
+       actual-interface=ether1 vrf=main 
+
+ 1     ;;; LAN
+       address=192.168.10.1/24 network=192.168.10.0 interface=ether2 
+       actual-interface=ether2 vrf=main 
+
+ 2     ;;; WAN-Laboratorio
+       address=172.16.100.1/24 network=172.16.100.0 interface=ether3 
+       actual-interface=ether3 vrf=main
+rutas
+Flags: D - DYNAMIC; X - DISABLED, I - INACTIVE, A - ACTIVE; 
+c - CONNECT, s - STATIC, r - RIP, b - BGP, o - OSPF, i - IS-IS, d - DHCP, v - VPN, m - MODEM, y - BGP-MPLS-VPN;
+H - HW-OFFLOADED; + - ECMP 
+   DAc   dst-address=10.60.30.0/24 routing-table=main gateway=ether1 
+         immediate-gw=ether1 distance=0 scope=10 target-scope=5 
+         local-address=10.60.30.202%ether1 
+
+   DAc   dst-address=172.16.100.0/24 routing-table=main gateway=ether3 
+         immediate-gw=ether3 distance=0 scope=10 target-scope=5 
+         local-address=172.16.100.1%ether3 
+
+   DAc   dst-address=192.168.10.0/24 routing-table=main gateway=ether2 
+         immediate-gw=ether2 distance=0 scope=10 target-scope=5 
+         local-address=192.168.10.1%ether2
+vecino_tap
+Flags: X - DISABLED, I - INVALID, H - DHCP, D - DYNAMIC, P - PUBLISHED; 
+C - COMPLETE 
+ 0 DC address=10.60.30.1 mac-address=7E:18:8A:FB:EF:5B interface=ether1 
+      published=no status="delay" vrf=main
+SW1 10.60.30.204 · SSH autenticado por gns3tap0
+identidad
+SW1-MikroTik
+version
+7.22.1 (stable)
+direcciones
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC; S - SLAVE 
+ 0     ;;; Gestion
+       address=10.60.30.204/24 network=10.60.30.0 interface=ether1 
+       actual-interface=ether1 vrf=main 
+
+ 1     ;;; Administracion LAN
+       address=192.168.10.2/24 network=192.168.10.0 interface=bridge-lan 
+       actual-interface=bridge-lan vrf=main
+rutas
+Flags: D - DYNAMIC; X - DISABLED, I - INACTIVE, A - ACTIVE; 
+c - CONNECT, s - STATIC, r - RIP, b - BGP, o - OSPF, i - IS-IS, d - DHCP, v - VPN, m - MODEM, y - BGP-MPLS-VPN;
+H - HW-OFFLOADED; + - ECMP 
+   DAc   dst-address=10.60.30.0/24 routing-table=main gateway=ether1 
+         immediate-gw=ether1 distance=0 scope=10 target-scope=5 
+         local-address=10.60.30.204%ether1 
+
+   DAc   dst-address=192.168.10.0/24 routing-table=main gateway=bridge-lan 
+         immediate-gw=bridge-lan distance=0 scope=10 target-scope=5 
+         local-address=192.168.10.2%bridge-lan
+vecino_tap
+Flags: X - DISABLED, I - INVALID, H - DHCP, D - DYNAMIC, P - PUBLISHED; 
+C - COMPLETE 
+ 0 DC address=10.60.30.1 mac-address=7E:18:8A:FB:EF:5B interface=ether1 
+      published=no status="delay" vrf=main

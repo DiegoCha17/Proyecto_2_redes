@@ -1,0 +1,7 @@
+Sin ventana XWayland única visible para "GNS3"
+02a_topologia_gns3_api.png: 914 × 605 · NetAgent QA | Estado de nodos en API GNS3
+06_conectividad_antes_bloqueo.png: 914 × 605 · NetAgent QA | Línea base LAN y WAN
+17_politicas_seguridad.png: 914 × 605 · NetAgent QA | Políticas de seguridad
+18_registros_auditoria.png: 914 × 605 · NetAgent QA | Auditoría y selección del modelo
+16a_cancelacion_simulada.png: 914 × 605 · NetAgent QA | Cancelación simulada
+15a_idempotencia_simulada.png: 914 × 605 · NetAgent QA | Idempotencia simulada

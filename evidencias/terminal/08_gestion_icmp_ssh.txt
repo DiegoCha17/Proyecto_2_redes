@@ -1,0 +1,4 @@
+10.60.30.202 por wlo1; origen 192.168.1.4
+Sondeo omitido: no existe una ruta directa por el TAP dedicado.
+10.60.30.204 por wlo1; origen 192.168.1.4
+Sondeo omitido: no existe una ruta directa por el TAP dedicado.

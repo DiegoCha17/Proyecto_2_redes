@@ -1,0 +1,29 @@
+
+auditoria_simulada_function_calling.json (7 eventos)
+01 diagnóstico previo de bloqueo
+02 selección mediante function calling
+03 propuesta de bloqueo: El estado observado de la regla difiere del solicitado.
+04 aprobación explícita otorgada
+05 ejecución de escritura
+06 verificación independiente de bloqueo
+07 verificación posterior confirmada
+
+auditoria_simulada_respaldo.json (7 eventos)
+01 diagnóstico previo de bloqueo
+02 respaldo determinista: propuesta del modelo no coincide
+03 propuesta de bloqueo: El estado observado de la regla difiere del solicitado.
+04 aprobación explícita otorgada
+05 ejecución de escritura
+06 verificación independiente de bloqueo
+07 verificación posterior confirmada
+
+auditoria_simulada_cancelacion.json (4 eventos)
+01 diagnóstico previo de bloqueo
+02 selección mediante function calling
+03 propuesta de bloqueo: El estado observado de la regla difiere del solicitado.
+04 aprobación rechazada
+
+auditoria_simulada_idempotencia.json (3 eventos)
+01 diagnóstico previo de bloqueo
+02 propuesta de bloqueo: La regla administrada ya tiene el estado solicitado.
+03 La regla administrada ya tiene el estado solicitado; no se requiere cambio.

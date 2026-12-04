@@ -1,0 +1,544 @@
+/tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+[ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+Traceback (most recent call last):
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+    exit_code = cli.run()
+  File "/tmp/netagent-ansible22/ansible/cli/adhoc.py", line 112, in run
+    super(AdHocCLI, self).run()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 174, in run
+    self.parse()
+    ~~~~~~~~~~^^
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 480, in parse
+    options = self.parser.parse_args(self.args[1:])
+  File "/usr/lib/python3.14/argparse.py", line 2016, in parse_args
+    args, argv = self.parse_known_args(args, namespace)
+                 ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/argparse.py", line 2026, in parse_known_args
+    return self._parse_known_args2(args, namespace, intermixed=False)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/argparse.py", line 2055, in _parse_known_args2
+    namespace, args = self._parse_known_args(args, namespace, intermixed)
+                      ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/argparse.py", line 2306, in _parse_known_args
+    start_index = consume_optional(start_index)
+  File "/usr/lib/python3.14/argparse.py", line 2230, in consume_optional
+    take_action(action, args, option_string)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/argparse.py", line 2131, in take_action
+    action(self, namespace, argument_values, option_string)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 160, in __call__
+    ansible_version = to_native(version(getattr(parser, 'prog')))
+                                ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+    gitinfo = _gitinfo()
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+    return _git_repo_info(repo_path)
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+    with open(os.path.join(repo_path, "HEAD")) as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+    raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+/tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+[ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+Traceback (most recent call last):
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+    exit_code = cli.run()
+  File "/tmp/netagent-ansible22/ansible/cli/doc.py", line 942, in run
+    super(DocCLI, self).run()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+    display.vv(to_text(opt_help.version(self.parser.prog)))
+                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+    gitinfo = _gitinfo()
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+    return _git_repo_info(repo_path)
+  File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+    with open(os.path.join(repo_path, "HEAD")) as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+    raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+
+FFFFFF..F..FF...                                             [100%]
+=================================== FAILURES ===================================
+_______________ PruebaConsultaBloqueo.test_accion_no_coincidente _______________
+tests/test_ansible_consultar_bloqueo.py:87: in test_accion_no_coincidente
+    resultado = self.procesar([s.replace('NETAGENT_PROP|action|drop', 'NETAGENT_PROP|action|accept') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+______________________ PruebaConsultaBloqueo.test_ausente ______________________
+tests/test_ansible_consultar_bloqueo.py:46: in test_ausente
+    resultado = self.procesar([])
+                ^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+___________________ PruebaConsultaBloqueo.test_deshabilitada ___________________
+tests/test_ansible_consultar_bloqueo.py:75: in test_deshabilitada
+    resultado = self.procesar([s.replace('|false', '|true') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_______________ PruebaConsultaBloqueo.test_eco_con_bloque_vacio ________________
+tests/test_ansible_consultar_bloqueo.py:120: in test_eco_con_bloque_vacio
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_________ PruebaConsultaBloqueo.test_eco_fragmentado_antes_del_bloque __________
+tests/test_ansible_consultar_bloqueo.py:108: in test_eco_fragmentado_antes_del_bloque
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_______________ PruebaConsultaBloqueo.test_existente_habilitada ________________
+tests/test_ansible_consultar_bloqueo.py:69: in test_existente_habilitada
+    resultado = self.procesar(self.regla_v2())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+__________________ PruebaConsultaBloqueo.test_no_coincidente ___________________
+tests/test_ansible_consultar_bloqueo.py:81: in test_no_coincidente
+    resultado = self.procesar([s.replace('192.168.10.50/32', '192.168.10.60') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+___ PruebaConsultaBloqueo.test_redaccion_real_preserva_alias_y_dato_interno ____
+tests/test_ansible_consultar_bloqueo.py:54: in test_redaccion_real_preserva_alias_y_dato_interno
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_______________ PruebaConsultaBloqueo.test_regla_completa_valida _______________
+tests/test_ansible_consultar_bloqueo.py:144: in test_regla_completa_valida
+    r = self.procesar(self.regla_v2([('dynamic', 'false'), ('invalid', 'no')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='protocol') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='dst-port') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='in-interface') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='src-address-list') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-ansible22/ansible/cli/playbook.py", line 90, in run
+E       super(PlaybookCLI, self).run()
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 187, in run
+E       display.vv(to_text(opt_help.version(self.parser.prog)))
+E                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 292, in version
+E       gitinfo = _gitinfo()
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 282, in _gitinfo
+E       return _git_repo_info(repo_path)
+E     File "/tmp/netagent-ansible22/ansible/cli/arguments/option_helpers.py", line 252, in _git_repo_info
+E       with open(os.path.join(repo_path, "HEAD")) as f:
+E            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: [Errno 2] No such file or directory: '/tmp/.git/HEAD'
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='connection-state') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 1 != 0 : Traceback (most recent call last):
+E     File "/tmp/netagent-ansible22/bin/ansible-playbook", line 5, in <module>
+E     File "/tmp/netagent-ansible22/ansible/cli/__init__.py", line 86, in <module>
+E     File "/tmp/netagent-ansible22/ansible/_internal/__init__.py", line 7, in <module>
+E     File "/tmp/netagent-ansible22/ansible/module_utils/_internal/_json/__init__.py", line 9, in <module>
+E     File "/tmp/netagent-ansible22/ansible/module_utils/_internal/_json/_profiles/__init__.py", line 10, in <module>
+E   ImportError: cannot import name '_tags' from 'ansible.module_utils._internal._datatag' (/tmp/netagent-ansible22/ansible/module_utils/_internal/_datatag/__init__.py)
+=========================== short test summary info ============================
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_accion_no_coincidente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_ausente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_deshabilitada
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_eco_con_bloque_vacio
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_eco_fragmentado_antes_del_bloque
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_existente_habilitada
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_no_coincidente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_redaccion_real_preserva_alias_y_dato_interno
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_regla_completa_valida
+SUBFAILED(campo='protocol') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='dst-port') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='in-interface') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='src-address-list') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='connection-state') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+14 failed, 7 passed, 7 subtests passed in 13.23s

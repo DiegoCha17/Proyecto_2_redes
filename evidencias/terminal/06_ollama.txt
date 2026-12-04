@@ -1,0 +1,21 @@
+-rw-rw-r-- 1 harold harold 1.6G Dec  2 20:56 /tmp/netagent-ollama/ollama.tar.zst
+{"version":"0.40.19"}
+NAME        ID              SIZE      MODIFIED               
+qwen3:4b    359d7dd4bcda    2.5 GB    Less than a second ago    
+{
+  "version_ollama": "0.40.19",
+  "modelo": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "tamano_bytes": 2497293931,
+  "ambito": "SDK del proyecto, Ollama y modelo reales. Solo propuesta. No se invocan herramientas.",
+  "llamadas": [
+    {
+      "herramienta": "consultar_interfaces",
+      "argumentos": {
+        "equipo": "r1"
+      },
+      "id": "call_z5cyqxgs"
+    }
+  ],
+  "coincide": true
+}

@@ -1,0 +1,255 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+___ PruebaConsultaBloqueo.test_redaccion_real_preserva_alias_y_dato_interno ____
+tests/test_ansible_consultar_bloqueo.py:54: in test_redaccion_real_preserva_alias_y_dato_interno
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 2 != 0 : {
+E       "custom_stats": {},
+E       "global_custom_stats": {},
+E       "plays": [
+E           {
+E               "play": {
+E                   "duration": {
+E                       "end": "2026-12-03T02:43:14.148590Z",
+E                       "start": "2026-12-03T02:43:13.804687Z"
+E                   },
+E                   "id": "bfa9e01f-8026-172c-1b2a-000000000002",
+E                   "name": "Probar procesamiento sin conexiones de red",
+E                   "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:2"
+E               },
+E               "tasks": [
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false,
+E                               "skipped": true
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.841568Z",
+E                               "start": "2026-12-03T02:43:13.814161Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000004",
+E                           "name": "Registrar secreto sint\u00e9tico para la prueba de redacci\u00f3n",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:10"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.859938Z",
+E                               "start": "2026-12-03T02:43:13.843395Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000005",
+E                           "name": "Simular salida de RouterOS",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:15"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.include_tasks",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.875639Z",
+E                               "start": "2026-12-03T02:43:13.861829Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000006",
+E                           "name": "Ejecutar el procesamiento real",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:20"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.916717Z",
+E                               "start": "2026-12-03T02:43:13.883157Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-00000000001e",
+E                           "name": "Normalizar l\u00edneas de la consulta",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/ansible/tareas/procesar_bloqueo.yml:4"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": false,
+E                               "_ansible_verbose_always": true,
+E                               "action": "ansible.builtin.assert",
+E                               "changed": false,
+E                               "msg": "All assertions passed"
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.969259Z",
+E                               "start": "2026-12-03T02:43:13.919303Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-00000000001f",
+E                           "name": "Validar marcadores \u00fanicos y final de respuesta",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/ansible/tareas/procesar_bloqueo.yml:9"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:13.997033Z",
+E                               "start": "2026-12-03T02:43:13.972939Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000020",
+E                           "name": "Extraer bloque posterior al eco de la terminal",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/ansible/tareas/procesar_bloqueo.yml:18"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": false,
+E                               "_ansible_verbose_always": true,
+E                               "action": "ansible.builtin.assert",
+E                               "changed": false,
+E                               "msg": "All assertions passed"
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:14.027525Z",
+E                               "start": "2026-12-03T02:43:13.998983Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000021",
+E                           "name": "Rechazar l\u00edneas anteriores que no correspondan al eco observado",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/ansible/tareas/procesar_bloqueo.yml:24"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:14.055527Z",
+E                               "start": "2026-12-03T02:43:14.029077Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000022",
+E                           "name": "Construir resultado estructurado",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/ansible/tareas/procesar_bloqueo.yml:30"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": false,
+E                               "_ansible_verbose_always": true,
+E                               "action": "ansible.builtin.assert",
+E                               "changed": false,
+E                               "msg": "All assertions passed"
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:14.085375Z",
+E                               "start": "2026-12-03T02:43:14.057712Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000007",
+E                           "name": "Comprobar el dato interno antes de la presentaci\u00f3n",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:23"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": false,
+E                               "action": "ansible.builtin.debug",
+E                               "changed": false,
+E                               "false_condition": "not probar_redaccion | default(false) or mascara_nativa",
+E                               "skip_reason": "Conditional result was False",
+E                               "skipped": true
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:14.112537Z",
+E                               "start": "2026-12-03T02:43:14.087364Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000008",
+E                           "name": "Resultado JSON de NetAgent-IA",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:28"
+E                       }
+E                   },
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": false,
+E                               "action": "ansible.builtin.debug",
+E                               "changed": false,
+E                               "exception": "(traceback unavailable)",
+E                               "failed": true,
+E                               "msg": "Task failed: Error while resolving `var` expression: The filter plugin 'netagent_sanear_claves_prueba' failed: _AnsibleLazyTemplateDict.__init__() missing 1 required positional argument: 'contents'"
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:43:14.148590Z",
+E                               "start": "2026-12-03T02:43:14.114827Z"
+E                           },
+E                           "id": "bfa9e01f-8026-172c-1b2a-000000000009",
+E                           "name": "Resultado JSON con el saneador de claves de Ansible anterior a 2.22",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:32"
+E                       }
+E                   }
+E               ]
+E           }
+E       ],
+E       "stats": {
+E           "localhost": {
+E               "changed": 0,
+E               "failures": 1,
+E               "ignored": 0,
+E               "ok": 8,
+E               "rescued": 0,
+E               "skipped": 2,
+E               "unreachable": 0
+E           }
+E       }
+E   }
+=========================== short test summary info ============================
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_redaccion_real_preserva_alias_y_dato_interno
+1 failed in 1.17s

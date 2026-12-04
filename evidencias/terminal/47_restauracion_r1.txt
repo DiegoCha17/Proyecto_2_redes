@@ -1,0 +1,12 @@
+R1 · comparación SSH del estado inicial y final
+comentario: coincide
+cantidad: coincide
+legacy: coincide
+firewall: coincide
+direcciones: coincide
+rutas: coincide
+estado_ether2: coincide
+Comentario inicial/final: «» / «»
+Reglas administradas inicial/final: 0 / 0
+SHA-256 de firewall al inicio: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SHA-256 de firewall al final:  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

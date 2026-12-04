@@ -1,0 +1,4 @@
+La ventana del proyecto GNS3 no apareció entre las ventanas XWayland que se podían capturar. El selector de GNOME devolvió el estado 2.
+E02a registra los nodos iniciados mediante la API local. E02b presenta los siete nodos, sus posiciones y sus siete enlaces a partir del archivo del proyecto, con el estado de ejecución contrastado con T26.
+
+En la revisión final se incorporó E02, la captura nativa aportada por el operador. Las evidencias E02a y E02b quedaron como referencias complementarias.

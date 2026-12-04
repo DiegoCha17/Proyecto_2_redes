@@ -1,0 +1,33 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ PruebaParserRouterOS.test_distingue_banderas_combinadas_de_puertos_del_bridge _
+
+self = <tests.test_estado_interfaces.PruebaParserRouterOS testMethod=test_distingue_banderas_combinadas_de_puertos_del_bridge>
+
+        def test_distingue_banderas_combinadas_de_puertos_del_bridge(self):
+            salida = """\
+    Flags: X - DISABLED, R - RUNNING; S - SLAVE
+     0 RS name="ether2" type="ether"
+     1  S name="ether3" type="ether"
+     2 XS name="ether4" type="ether"
+    """
+>           self.assertEqual(
+                [(i["nombre"], i["estado"]) for i in parsear_interfaces(salida)],
+                [("ether2", "running"), ("ether3", "down"), ("ether4", "disabled")],
+            )
+E           AssertionError: Lists differ: [('ether2', 'down'), ('ether3', 'down'), ('ether4', 'down')] != [('ether2', 'running'), ('ether3', 'down'), ('ether4', 'disabled')]
+E           
+E           First differing element 0:
+E           ('ether2', 'down')
+E           ('ether2', 'running')
+E           
+E           - [('ether2', 'down'), ('ether3', 'down'), ('ether4', 'down')]
+E           ?              ^^^                                      ^^^
+E           
+E           + [('ether2', 'running'), ('ether3', 'down'), ('ether4', 'disabled')]
+E           ?              ^^ ++++                                     ^^^^^^^
+
+tests/test_estado_interfaces.py:114: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_estado_interfaces.py::PruebaParserRouterOS::test_distingue_banderas_combinadas_de_puertos_del_bridge
+1 failed, 26 deselected in 0.12s

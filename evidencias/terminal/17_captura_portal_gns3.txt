@@ -1,0 +1,2 @@
+Solicitud enviada al portal de GNOME.
+El portal devolvió el estado 2.

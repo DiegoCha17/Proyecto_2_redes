@@ -1,0 +1,7 @@
+Configuración temporal de Servidor-WAN
+8: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN qlen 1000
+    inet 172.16.100.10/24 scope global eth0
+       valid_lft forever preferred_lft forever
+default via 172.16.100.1 dev eth0 
+172.16.100.0/24 dev eth0 scope link  src 172.16.100.10 
+__QA_WAN_ACTIVA__

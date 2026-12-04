@@ -1,0 +1,5 @@
+2026-12-02T21:23:27-06:00
+Transporte requerido por CU-02: ansible-pylibssh 1.4.0
+R1 credenciales no disponibles
+SW1 credenciales no disponibles
+Vault disponible: False

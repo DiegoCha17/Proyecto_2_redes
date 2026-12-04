@@ -1,0 +1,12 @@
+Lectura SSH independiente de R1-MikroTik
+Comentario de ether2: «»
+Reglas NETAGENT_LAB_192.168.10.50: 1
+Reglas legadas: 0
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC 
+ 0    ;;; NETAGENT_LAB_192.168.10.50
+      chain=forward action=drop src-address=192.168.10.50 
+      dst-address=172.16.100.10
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN    ACTION  BYTES  PACKETS
+;;; NETAGENT_LAB_192.168.10.50
+0 forward  drop      336        4

@@ -1,0 +1,65 @@
+........................................................................ [ 18%]
+...................................... [ 27%]
+.................................... [ 37%]
+.F............................................................ [ 52%]
+................................................................... [ 69%]
+........................................................................ [ 88%]
+...............................................                [100%]
+=================================== FAILURES ===================================
+___ PruebaConsultaBloqueo.test_redaccion_real_preserva_alias_y_dato_interno ____
+tests/test_ansible_consultar_bloqueo.py:54: in test_redaccion_real_preserva_alias_y_dato_interno
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 2 != 0 : {
+E       "custom_stats": {},
+E       "global_custom_stats": {},
+E       "plays": [
+E           {
+E               "play": {
+E                   "duration": {
+E                       "end": "2026-12-03T02:37:45.382608Z",
+E                       "start": "2026-12-03T02:37:45.342047Z"
+E                   },
+E                   "id": "c9b0fa1d-e5bc-e716-d402-000000000002",
+E                   "name": "Probar procesamiento sin conexiones de red",
+E                   "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:2"
+E               },
+E               "tasks": [
+E                   {
+E                       "hosts": {
+E                           "localhost": {
+E                               "_ansible_no_log": true,
+E                               "action": "ansible.builtin.set_fact",
+E                               "censored": "the output has been hidden due to the fact that 'no_log: true' was specified for this result",
+E                               "changed": false,
+E                               "exception": "(traceback unavailable)",
+E                               "failed": true
+E                           }
+E                       },
+E                       "task": {
+E                           "duration": {
+E                               "end": "2026-12-03T02:37:45.382608Z",
+E                               "start": "2026-12-03T02:37:45.352260Z"
+E                           },
+E                           "id": "c9b0fa1d-e5bc-e716-d402-000000000004",
+E                           "name": "Registrar secreto sint\u00e9tico para la prueba de redacci\u00f3n",
+E                           "path": "/home/harold/Descargas/Proyecto_2_redes/tests/ansible/consulta_bloqueo_local.yml:7"
+E                       }
+E                   }
+E               ]
+E           }
+E       ],
+E       "stats": {
+E           "localhost": {
+E               "changed": 0,
+E               "failures": 1,
+E               "ignored": 0,
+E               "ok": 0,
+E               "rescued": 0,
+E               "skipped": 0,
+E               "unreachable": 0
+E           }
+E       }
+E   }
+=========================== short test summary info ============================
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_redaccion_real_preserva_alias_y_dato_interno
+1 failed, 393 passed, 167 subtests passed in 43.18s

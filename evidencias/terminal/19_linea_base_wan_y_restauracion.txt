@@ -1,0 +1,44 @@
+API GNS3 2.2.61
+Proyectos registrados: 3
+Proyecto_AgenteIA_Redes 5901fa9d-f0b2-4bba-a5be-f04e9fae6f1a opened /home/harold/Descargas/Proyecto_AgenteIA_Redes
+MikroTikCHR7.22.1-1 qemu started 5000
+MikroTikCHR7.22.1-2 qemu started 5002
+Cloud1 cloud started None
+Switch1 ethernet_switch started 5005
+PC1 vpcs started 5006
+PC2 vpcs started 5008
+Servidor-WAN docker started 5010
+Enlace activo configurado en Cloud1: gns3tap0
+__QA_WAN_CONFIGURADA__
+8: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN qlen 1000
+    inet 172.16.100.10/24 scope global eth0
+       valid_lft forever preferred_lft forever
+default via 172.16.100.1 dev eth0 
+172.16.100.0/24 dev eth0 scope link  src 172.16.100.10
+
+PC1 durante la corrección temporal (4/4 respuestas)
+ping 172.16.100.10 -c 4
+
+84 bytes from 172.16.100.10 icmp_seq=1 ttl=63 time=3.284 ms
+84 bytes from 172.16.100.10 icmp_seq=2 ttl=63 time=2.816 ms
+84 bytes from 172.16.100.10 icmp_seq=3 ttl=63 time=2.787 ms
+84 bytes from 172.16.100.10 icmp_seq=4 ttl=63 time=2.800 ms
+
+
+PC1>
+
+PC2 durante la corrección temporal (4/4 respuestas)
+ping 172.16.100.10 -c 4
+
+84 bytes from 172.16.100.10 icmp_seq=1 ttl=63 time=2.709 ms
+84 bytes from 172.16.100.10 icmp_seq=2 ttl=63 time=3.205 ms
+84 bytes from 172.16.100.10 icmp_seq=3 ttl=63 time=2.345 ms
+84 bytes from 172.16.100.10 icmp_seq=4 ttl=63 time=2.276 ms
+
+
+PC2>
+
+Restauración por la consola del servidor: __QA_RESTAURADA__
+/ # 
+/ #
+Verificación independiente: eth0 vuelve a quedar sin IPv4 y sin ruta IPv4.

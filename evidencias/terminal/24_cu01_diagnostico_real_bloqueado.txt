@@ -1,0 +1,5 @@
+NetAgent> Diagnóstico de R1 y SW1
+No se pudo analizar R1 (configuracion): Faltan variables de entorno para R1: NETAGENT_R1_USUARIO, NETAGENT_R1_CLAVE. Copie .env.example a .env y complételas.
+
+No se pudo analizar SW1 (configuracion): Faltan variables de entorno para SW1: NETAGENT_SW1_USUARIO, NETAGENT_SW1_CLAVE. Copie .env.example a .env y complételas.
+Diagnóstico bloqueado por falta de autenticación.

@@ -1,0 +1,5 @@
+Lectura SSH independiente de R1-MikroTik
+Comentario de ether2: «LAN-LAB»
+Reglas NETAGENT_LAB_192.168.10.50: 0
+Reglas legadas: 0
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC

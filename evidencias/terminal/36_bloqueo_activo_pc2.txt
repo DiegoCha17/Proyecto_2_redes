@@ -1,0 +1,10 @@
+PC2: 4/4 respuestas de 172.16.100.10
+ping 172.16.100.10 -c 4
+
+84 bytes from 172.16.100.10 icmp_seq=1 ttl=63 time=3.098 ms
+84 bytes from 172.16.100.10 icmp_seq=2 ttl=63 time=3.543 ms
+84 bytes from 172.16.100.10 icmp_seq=3 ttl=63 time=2.872 ms
+84 bytes from 172.16.100.10 icmp_seq=4 ttl=63 time=3.325 ms
+
+
+PC2>

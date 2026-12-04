@@ -1,0 +1,13 @@
+/tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/harold/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/netagent-qa-tools/ansible22/ansible
+  ansible collection location = /home/harold/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/netagent-qa-tools/ansible22/bin/ansible
+  python version = 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] (/home/harold/Descargas/Proyecto_2_redes/.venv/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+................                                             [100%]
+16 passed, 12 subtests passed in 34.77s

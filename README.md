@@ -6,6 +6,12 @@ catálogo cerrado de herramientas, aprobación humana y verificación posterior.
 > **Estado actual:** el catálogo integra lectura y cambio Python y Ansible.
 > Ollama local es el proveedor predeterminado; OpenAI sigue disponible.
 
+El informe final de ocho páginas, la matriz de 20 casos aprobados y la
+trazabilidad R1–R6 están en la [documentación de pruebas](documentacion/README_PRUEBAS.md).
+La [salida de Pytest](evidencias/terminal/54_pytest_completo_banderas_rs.txt)
+registra 395 pruebas y 167 subpruebas aprobadas. Las capturas y salidas de
+terminal están en `evidencias/`.
+
 ### Ciclo de los casos de uso
 
 * **CU-01:** la solicitud inicia una lectura del catálogo y el agente informa el
@@ -60,10 +66,10 @@ comprueba por sí mismo si las contraseñas introducidas son correctas en SSH.
 No se puede detectar que una contraseña equivocada se haya introducido dos
 veces de la misma manera; la consulta de lectura siguiente comprueba el acceso.
 
-Para comprobar exclusivamente la autenticación de R1 con una lectura:
+Para comprobar la autenticación de R1 y SW1 con una lectura de sus identidades:
 
 ```bash
-.venv/bin/python scripts/ejecutar_con_vault.py -- ansible r1 -i ansible/inventario.ini -m community.routeros.command -a '{"commands":["/system identity print"]}'
+.venv/bin/python scripts/ejecutar_con_vault.py -- ansible mikrotik -i ansible/inventario.ini -m community.routeros.command -a '{"commands":["/system identity print"]}'
 ```
 
 Para iniciar el agente después de configurar Vault:
@@ -142,7 +148,9 @@ P2_Final_Grupo6/
 │   ├── test_comun.py          Pruebas de la capa común (SSH simulado)
 │   └── test_estado_interfaces.py  Pruebas del parser y de las respuestas JSON
 │
-└── registros/                 Informes JSON y registros de sesión
+├── documentacion/             Informe, matriz de pruebas e instrucciones
+├── evidencias/                Capturas y salidas de terminal
+└── registros/                 Informes JSON y registros de sesión (locales)
     └── .gitkeep
 ```
 
@@ -239,8 +247,10 @@ requieren GNS3. La sesión simulada de actualización sigue el guion lectura →
 modificación → relectura, y también cubre fallos de conexión, de modificación y
 de verificación.
 
-**`registros/`** — evidencia de ejecución. Los archivos se ignoran en Git salvo
-`.gitkeep`; el agente guarda aquí un JSON por sesión.
+**`registros/`** — evidencia local de ejecución. El agente guarda aquí un JSON
+por sesión. Los registros saneados de la entrega están en
+`registros/registros_saneados/`. Git solo versiona `.gitkeep` en esta carpeta.
+El ZIP de respaldo también se conserva localmente y se excluye de Git.
 
 ---
 
@@ -348,8 +358,8 @@ seguro transmitirlo. No incluye IP, credenciales ni detalles internos de error.
 El modelo puede responder, proponer otra lectura o solicitar el cambio autorizado.
 La consola muestra además el resultado detallado de cada lectura al operador;
 los datos adicionales no se incorporan al historial enviado al modelo.
-`NETAGENT_MAX_HERRAMIENTAS` limita las llamadas por solicitud (por defecto 6),
-independientemente de `NETAGENT_MAX_PASOS`, que limita mensajes por sesión.
+`NETAGENT_MAX_HERRAMIENTAS` limita las llamadas a herramientas por solicitud
+(por defecto 6). `NETAGENT_MAX_PASOS` limita los pasos por sesión (por defecto 12).
 Toda escritura requiere un diagnóstico previo real del equipo en la misma
 solicitud. Si el modelo propone escribir primero, el agente realiza una lectura
 y devuelve el diagnóstico para que el modelo vuelva a decidir. Si el comentario
@@ -599,7 +609,7 @@ protección frente a código local que pueda fabricar objetos o invocar Ansible
 directamente. El adaptador deberá aceptar únicamente llamadas del controlador y
 mantener protegidas las credenciales y el acceso al proceso.
 
-Para R7, el controlador deberá registrar cronológicamente diagnóstico filtrado,
+Para la auditoría de operaciones, el controlador deberá registrar cronológicamente diagnóstico filtrado,
 propuesta y parámetros, decisión del operador, ejecución y verificación
 independiente, usando el registro de sesión existente y sin guardar secretos.
 La integración, la comprobación contra el estado inmediatamente antes del

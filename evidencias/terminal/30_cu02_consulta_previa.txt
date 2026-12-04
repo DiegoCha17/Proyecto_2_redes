@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "equipo": "R1",
+  "origen": "192.168.10.50",
+  "destino": "172.16.100.10",
+  "bloqueo_configurado": false,
+  "reglas_duplicadas": false,
+  "segura_para_modificar": false,
+  "regla_administrada_existente": false,
+  "bloqueo_efectivo": null,
+  "changed": false,
+  "error": null
+}

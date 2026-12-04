@@ -1,0 +1,12 @@
+NetAgent> Desbloquea PC1 en R1.
+Vista previa de la modificación (todavía no se envió nada al equipo):
+  Herramienta:       gestionar_bloqueo
+  Equipo:            R1
+  IP de origen:      192.168.10.50
+  Destino:           172.16.100.10
+  Acción:            permitir
+  Regla:             NETAGENT_LAB_192.168.10.50
+  Efecto:            Solo se modificará la regla administrada NETAGENT_LAB_ para la IP indicada hacia 172.16.100.10 en R1.
+  La operación se ejecutará solo después de una aprobación humana explícita.
+  Diagnóstico: bloqueo configurado no. La regla administrada ya tiene el estado solicitado.
+La regla administrada ya tiene el estado solicitado; no se requiere cambio.

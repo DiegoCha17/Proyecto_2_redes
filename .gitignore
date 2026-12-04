@@ -14,6 +14,9 @@ __pycache__/
 registros/*
 !registros/.gitkeep
 
+# --- Respaldo local de la entrega ---
+/Proyecto2_Pruebas_Evidencias_Saborio.zip
+
 # --- Ansible ---
 *.retry
 .ansible/

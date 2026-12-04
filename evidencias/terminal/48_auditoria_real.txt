@@ -1,0 +1,18 @@
+Auditoría de NetAgent-IA en el proyecto GNS3
+
+CU-01 · 2 eventos cronológicos · modelo qwen3:4b
+  2 lecturas de interfaces; 0 escrituras.
+
+CU-02 · 20 eventos cronológicos · modelo qwen3:4b
+  Aprobaciones: 2 · Rechazos: 0 · Cambios: 2 · Repeticiones idempotentes: 2.
+  Selección mediante function calling: 2 · Respaldo determinista: 0.
+  Paso 6: verificación independiente de bloqueo · ok=true.
+  Paso 16: verificación independiente de bloqueo · ok=true.
+
+CU-03 · 15 eventos cronológicos · modelo qwen3:4b
+  Aprobaciones: 1 · Rechazos: 1 · Cambios: 1 · Repeticiones idempotentes: 1.
+  Selección mediante function calling: 2 · Respaldo determinista: 1.
+  La repetición leyó LAN-LAB y terminó sin aprobación ni escritura.
+  Paso 6: verificación independiente · ok=true.
+
+Fuentes: auditoria_real_cu01.json, auditoria_real_cu02.json y auditoria_real_cu03.json.

@@ -1,0 +1,10 @@
+API GNS3 2.2.61
+Proyectos registrados: 3
+Proyecto_AgenteIA_Redes 5901fa9d-f0b2-4bba-a5be-f04e9fae6f1a opened /home/harold/Descargas/Proyecto_AgenteIA_Redes
+MikroTikCHR7.22.1-1 qemu started 5000
+MikroTikCHR7.22.1-2 qemu started 5002
+Cloud1 cloud started None
+Switch1 ethernet_switch started 5005
+PC1 vpcs started 5006
+PC2 vpcs started 5008
+Servidor-WAN docker started 5010

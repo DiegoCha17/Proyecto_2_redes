@@ -1,0 +1,31 @@
+03_conectividad_mikrotik.png: 1026 × 461 · NetAgent QA | Autenticación SSH de R1 y SW1
+05_diagnostico_interfaces.png: 1026 × 641 · NetAgent QA | CU-01, consulta de interfaces
+07_aprobacion_bloqueo.png: 1026 × 461 · NetAgent QA | Aprobación del bloqueo de PC1
+08_firewall_configurado.png: 1026 × 461 · NetAgent QA | Regla, orden y contadores en R1
+09_pc1_bloqueada.png: 1026 × 461 · NetAgent QA | PC1 con la regla activa
+10_pc2_conectividad.png: 1026 × 461 · NetAgent QA | PC2 con la regla activa
+11_desbloqueo.png: 1026 × 461 · NetAgent QA | Aprobación y verificación del desbloqueo
+12_conectividad_restaurada.png: 1026 × 461 · NetAgent QA | PC1 después del desbloqueo
+13_cambio_comentario.png: 1026 × 461 · NetAgent QA | Aprobación del comentario LAN-LAB
+14_verificacion_comentario.png: 1026 × 461 · NetAgent QA | Lectura del comentario de ether2
+15_idempotencia.png: 1026 × 461 · NetAgent QA | Idempotencia de bloqueo y comentario
+16_cancelacion_operacion.png: 1026 × 479 · NetAgent QA | Rechazo y lectura posterior
+18_registros_auditoria.png: 1026 × 515 · NetAgent QA | Auditoría de las operaciones en GNS3
+E05.png: 1026 × 641 · NetAgent QA | CU-01, consulta de interfaces
+Verificada E05 · 05_diagnostico_interfaces.png
+E07.png: 1026 × 461 · NetAgent QA | Aprobación del bloqueo de PC1
+Verificada E07 · 07_aprobacion_bloqueo.png
+E08.png: 1026 × 461 · NetAgent QA | Regla, orden y contadores en R1
+Verificada E08 · 08_firewall_configurado.png
+E09.png: 1026 × 461 · NetAgent QA | PC1 con la regla activa
+Verificada E09 · 09_pc1_bloqueada.png
+E10.png: 1026 × 461 · NetAgent QA | PC2 con la regla activa
+Verificada E10 · 10_pc2_conectividad.png
+E11.png: 1026 × 461 · NetAgent QA | Aprobación y verificación del desbloqueo
+Verificada E11 · 11_desbloqueo.png
+E12.png: 1026 × 461 · NetAgent QA | PC1 después del desbloqueo
+Verificada E12 · 12_conectividad_restaurada.png
+E16.png: 1026 × 479 · NetAgent QA | Rechazo y lectura posterior
+Verificada E16 · 16_cancelacion_operacion.png
+E18.png: 1026 × 515 · NetAgent QA | Auditoría de las operaciones en GNS3
+Verificada E18 · 18_registros_auditoria.png

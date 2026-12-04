@@ -1,0 +1,10 @@
+NetAgent> Cambia el comentario de ether2 en R1 a LAN-LAB.
+Vista previa de la modificación (todavía no se envió nada al equipo):
+  Herramienta:       actualizar_comentario
+  Equipo:            R1
+  Interfaz:          ether2
+  Comentario actual:  «LAN-LAB»
+  Comentario nuevo:   «LAN-LAB»
+  Justificación:     El comentario observado ya coincide con el solicitado.
+  Efecto:             solo se modificará la propiedad comment.
+El comentario de ether2 en R1 ya coincide con «LAN-LAB»; no se requiere cambio.

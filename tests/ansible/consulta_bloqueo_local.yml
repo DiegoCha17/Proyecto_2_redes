@@ -3,11 +3,14 @@
   hosts: localhost
   connection: local
   gather_facts: false
+  vars:
+    secreto_sintetico: admin
+    mascara_nativa: "{{ ansible_version.major > 2 or (ansible_version.major == 2 and ansible_version.minor >= 22) }}"
   tasks:
     - name: Registrar secreto sintético para la prueba de redacción
       ansible.builtin.set_fact:
-        secreto_sintetico: "{{ 'admin' | ansible.builtin.register_secret }}"
-      when: probar_redaccion | default(false)
+        secreto_registrado: "{{ secreto_sintetico | ansible.builtin.register_secret }}"
+      when: probar_redaccion | default(false) and mascara_nativa
       no_log: true
     - name: Simular salida de RouterOS
       ansible.builtin.set_fact:
@@ -25,3 +28,10 @@
     - name: Resultado JSON de NetAgent-IA
       ansible.builtin.debug:
         var: netagent_resultado
+      when: not probar_redaccion | default(false) or mascara_nativa
+    - name: Resultado JSON con el saneador de claves de Ansible anterior a 2.22
+      vars:
+        netagent_presentacion: "{{ netagent_resultado | netagent_sanear_claves_prueba(secreto_sintetico) }}"
+      ansible.builtin.debug:
+        var: netagent_presentacion
+      when: probar_redaccion | default(false) and not mascara_nativa

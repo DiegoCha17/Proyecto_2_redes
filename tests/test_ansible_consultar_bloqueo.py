@@ -53,12 +53,17 @@ class PruebaConsultaBloqueo(unittest.TestCase):
         proceso = self.ejecutar_consulta(['NETAGENT_BEGIN_V1', 'NETAGENT_END_V1'], probar_redaccion=True)
         self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
         salida = json.loads(proceso.stdout)
-        resultados = [host['netagent_resultado'] for play in salida['plays']
+        resultados = [host[campo] for play in salida['plays']
                       for task in play['tasks'] for host in task.get('hosts', {}).values()
-                      if 'netagent_resultado' in host]
+                      for campo in ('netagent_resultado', 'netagent_presentacion') if campo in host]
         self.assertEqual(len(resultados), 1)
-        self.assertFalse(resultados[0]['existe'])
-        self.assertIn('regla_$REDACTED$istrada_existente', resultados[0])
+        resultado = resultados[0]
+        self.assertIs(resultado['existe'], False)
+        self.assertNotIn('regla_administrada_existente', resultado)
+        claves_redactadas = {'regla_$REDACTED$istrada_existente', 'regla_********istrada_existente'}
+        coincidencias = claves_redactadas.intersection(resultado)
+        self.assertEqual(len(coincidencias), 1)
+        self.assertIs(resultado[coincidencias.pop()], False)
 
     def test_existente_habilitada(self):
         resultado = self.procesar(self.regla_v2())

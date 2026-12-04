@@ -1,0 +1,41 @@
+
+NetAgent-IA — asistente de configuración del laboratorio MikroTik
+Proveedor: ollama    Modelo: qwen3:4b    Pasos por sesión: 12
+
+Equipos autorizados:
+  - R1 (router); escritura permitida en: ether2, ether4
+  - SW1 (switch); escritura permitida en: sin escrituras
+
+Ejemplos:
+  "Analiza R1"
+  "Muéstrame las interfaces de SW1"
+  "¿Qué interfaces están desconectadas?"
+  "Cambia el comentario de ether4 en R1"
+
+Toda modificación se muestra antes de aplicarse y requiere tu aprobación.
+Escribe /salir para terminar.
+
+NetAgent> Interfaces de R1 (9; 4 en estado running):
+  - ether1 | running | IP 10.60.30.202/24
+  - ether2 | running | IP 192.168.10.1/24
+  - ether3 | running | IP 172.16.100.1/24
+  - ether4 | down
+  - ether5 | down
+  - ether6 | down
+  - ether7 | down
+  - ether8 | down
+  - lo | running
+
+Interfaces de SW1 (10; 3 en estado running):
+  - ether1 | running | IP 10.60.30.204/24
+  - ether2 | down
+  - ether3 | down
+  - ether4 | down
+  - ether5 | down
+  - ether6 | down
+  - ether7 | down
+  - ether8 | down
+  - bridge-lan | running | IP 192.168.10.2/24 | «Bridge de red LAN»
+  - lo | running
+NetAgent> Hasta luego.
+Registro de la sesión: /home/harold/Descargas/Proyecto_2_redes/registros/sesion-20261203-112533.json

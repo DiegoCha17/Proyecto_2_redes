@@ -1,0 +1,12 @@
+R1 10.60.30.202 · SSH autenticado por gns3tap0
+comentario_ether2
+QA_START||QA_END
+regla_cu02
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC
+regla_legacy
+Flags: X - DISABLED, I - INVALID; D - DYNAMIC
+contador_cu02
+
+numero_reglas
+0
+0

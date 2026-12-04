@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0
+rootdir: /home/harold/Descargas/Proyecto_2_redes
+plugins: anyio-4.16.0, typeguard-4.4.4
+collected 90 items
+
+tests/test_diagnostico_conjunto.py ......                                [  6%]
+tests/test_agente_politicas.py ................                          [ 24%]
+tests/test_autorizacion_escritura.py .......                             [ 32%]
+tests/test_dispositivos_inexistentes.py ......                           [ 38%]
+tests/test_ciclo_cu02_catalogo.py ...........                            [ 51%]
+tests/test_ciclo_modificacion.py .........................               [ 78%]
+tests/test_proveedores_ia.py ..............                              [ 94%]
+tests/test_ansible_gestionar_bloqueo.py .....                            [100%]
+
+============================== 90 passed in 1.25s ==============================

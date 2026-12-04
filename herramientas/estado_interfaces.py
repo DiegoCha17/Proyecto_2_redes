@@ -156,7 +156,8 @@ def detectar_banderas(registro: str) -> set[str]:
     prefijo = sin_indice[: corte.start()] if corte else sin_indice
     if ";;;" in prefijo:  # línea de comentario, no hay banderas reales
         return set()
-    return set(re.findall(r"\b[A-Z]{1,4}\b", prefijo))
+    # RouterOS puede agrupar banderas, como RS para un puerto activo del bridge.
+    return set("".join(re.findall(r"\b[A-Z]{1,4}\b", prefijo)))
 
 
 def estado_interfaz(propiedades: dict[str, str], banderas: set[str]) -> str:

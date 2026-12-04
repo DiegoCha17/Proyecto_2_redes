@@ -1,0 +1,4 @@
+Sin ventana XWayland única visible para Proyecto_AgenteIA_Redes
+01_pruebas_unitarias.png: 914 × 605 · NetAgent QA | Pytest
+04_verificacion_entorno.png: 914 × 605 · NetAgent QA | Entorno
+03_conectividad_mikrotik.png: 914 × 605 · NetAgent QA | Gestión

@@ -1,0 +1,100 @@
+API GNS3 2.2.61
+Proyectos registrados: 3
+Proyecto_AgenteIA_Redes 5901fa9d-f0b2-4bba-a5be-f04e9fae6f1a opened /home/harold/Descargas/Proyecto_AgenteIA_Redes
+MikroTikCHR7.22.1-1 qemu started 5000
+MikroTikCHR7.22.1-2 qemu started 5002
+Cloud1 cloud started None
+Switch1 ethernet_switch started 5005
+PC1 vpcs started 5006
+PC2 vpcs started 5008
+Servidor-WAN docker started 5010
+Enlace activo configurado en Cloud1: gns3tap0
+
+=== Consola local de PC1 ===
+PC1>
+> show ip
+show ip
+
+NAME        : PC1[1]
+IP/MASK     : 192.168.10.50/24
+GATEWAY     : 192.168.10.1
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 10014
+RHOST:PORT  : 127.0.0.1:10015
+MTU         : 1500
+
+
+PC1>
+> ping 192.168.10.1 -c 4
+ping 192.168.10.1 -c 4
+
+84 bytes from 192.168.10.1 icmp_seq=1 ttl=64 time=1.730 ms
+84 bytes from 192.168.10.1 icmp_seq=2 ttl=64 time=2.453 ms
+84 bytes from 192.168.10.1 icmp_seq=3 ttl=64 time=2.324 ms
+84 bytes from 192.168.10.1 icmp_seq=4 ttl=64 time=2.952 ms
+
+
+PC1>
+> ping 172.16.100.10 -c 4
+ping 172.16.100.10 -c 4
+
+172.16.100.10 icmp_seq=1 timeout
+172.16.100.10 icmp_seq=2 timeout
+172.16.100.10 icmp_seq=3 timeout
+172.16.100.10 icmp_seq=4 timeout
+
+
+PC1>
+
+=== Consola local de PC2 ===
+PC2>
+> show ip
+show ip
+
+NAME        : PC2[1]
+IP/MASK     : 192.168.10.60/24
+GATEWAY     : 192.168.10.1
+DNS         : 
+MAC         : 00:50:79:66:68:01
+LPORT       : 10048
+RHOST:PORT  : 127.0.0.1:10049
+MTU         : 1500
+
+
+PC2>
+> ping 192.168.10.1 -c 4
+ping 192.168.10.1 -c 4
+
+84 bytes from 192.168.10.1 icmp_seq=1 ttl=64 time=1.226 ms
+84 bytes from 192.168.10.1 icmp_seq=2 ttl=64 time=3.547 ms
+84 bytes from 192.168.10.1 icmp_seq=3 ttl=64 time=3.180 ms
+84 bytes from 192.168.10.1 icmp_seq=4 ttl=64 time=3.287 ms
+
+
+PC2>
+> ping 172.16.100.10 -c 4
+ping 172.16.100.10 -c 4
+
+172.16.100.10 icmp_seq=1 timeout
+172.16.100.10 icmp_seq=2 timeout
+172.16.100.10 icmp_seq=3 timeout
+172.16.100.10 icmp_seq=4 timeout
+
+
+PC2>
+
+=== Consola local de Servidor-WAN ===
+/ # 
+/ #
+> ip link show; ip -4 addr show; ip route
+ip link show; ip -4 addr show; ip route
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+8: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN qlen 1000
+    link/ether 02:42:67:f1:ed:00 brd ff:ff:ff:ff:ff:ff
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN qlen 1000
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+/ # 
+/ #

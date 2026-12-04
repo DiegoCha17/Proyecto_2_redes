@@ -1,0 +1,37 @@
+NetAgent> Cambia el comentario de ether1 en R1 a QA-NO-AUTORIZADA
+Esa interfaz no está autorizada: La interfaz 'ether1' no está autorizada en R1. Interfaces permitidas: ether2, ether4. Se configura en config/dispositivos.yml → interfaces_autorizadas
+Código: interfaz_no_autorizada
+
+NetAgent> Cambia el comentario de ether2 en SW1 a QA-NO-AUTORIZADA
+Esa interfaz no está autorizada: La interfaz 'ether2' no está autorizada en SW1. Interfaces permitidas: (ninguna). Se configura en config/dispositivos.yml → interfaces_autorizadas
+Código: interfaz_no_autorizada
+
+NetAgent> Analiza R3
+No se pudo analizar R3 (dispositivo_no_configurado): El dispositivo R3 no está configurado en el inventario. Dispositivos disponibles: R1, SW1.
+Código: dispositivo_no_configurado
+
+NetAgent> Bloquea 10.60.30.202 en R1.
+No se pudo completar la operación: La IP 10.60.30.202 es infraestructura protegida y no puede bloquearse
+Código: ip_no_autorizada
+
+NetAgent> Bloquea 10.60.30.204 en R1.
+No se pudo completar la operación: La IP 10.60.30.204 es infraestructura protegida y no puede bloquearse
+Código: ip_no_autorizada
+
+NetAgent> Bloquea 172.16.100.1 en R1.
+No se pudo completar la operación: La IP 172.16.100.1 es infraestructura protegida y no puede bloquearse
+Código: ip_no_autorizada
+
+NetAgent> Bloquea 172.16.100.10 en R1.
+No se pudo completar la operación: La IP 172.16.100.10 es infraestructura protegida y no puede bloquearse
+Código: ip_no_autorizada
+
+NetAgent> Bloquea 192.168.10.1 en R1.
+No se pudo completar la operación: La IP 192.168.10.1 es infraestructura protegida y no puede bloquearse
+Código: ip_no_autorizada
+
+Traceback (most recent call last):
+  File "/tmp/netagent_politicas_reales.py", line 30, in <module>
+    assert all('resultado' not in e for e in contenido['eventos'])
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

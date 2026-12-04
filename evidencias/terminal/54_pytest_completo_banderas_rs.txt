@@ -1,0 +1,12 @@
+Suite completa del repositorio después de corregir las banderas RS
+
+$ ANSIBLE_LOCAL_TEMP=/tmp .venv/bin/python -m pytest -x -v tests/
+platform linux -- Python 3.14.4, pytest-9.0.2, pluggy-1.6.0 -- /home/harold/Descargas/Proyecto_2_redes/.venv/bin/python
+plugins: anyio-4.16.0, typeguard-4.4.4
+collecting ... collected 395 items
+
+Prueba de regresión para puertos del bridge con banderas combinadas
+tests/test_estado_interfaces.py::PruebaParserRouterOS::test_distingue_banderas_combinadas_de_puertos_del_bridge PASSED [ 77%]
+
+Resultado de la suite completa
+================== 395 passed, 167 subtests passed in 22.58s ===================

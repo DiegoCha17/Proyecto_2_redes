@@ -1,0 +1,24 @@
+2026-12-02T21:18:59-06:00
+gns3tap0         UNKNOWN        10.60.30.1/24 
+10.60.30.202 por gns3tap0; origen 10.60.30.1
+PING 10.60.30.202 (10.60.30.202) from 10.60.30.1 gns3tap0: 56(84) bytes of data.
+64 bytes from 10.60.30.202: icmp_seq=1 ttl=64 time=0.835 ms
+64 bytes from 10.60.30.202: icmp_seq=2 ttl=64 time=1.31 ms
+64 bytes from 10.60.30.202: icmp_seq=3 ttl=64 time=1.30 ms
+
+--- 10.60.30.202 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2059ms
+rtt min/avg/max/mdev = 0.835/1.150/1.313/0.223 ms
+TCP/22: SSH-2.0-ROSSSH
+10.60.30.204 por gns3tap0; origen 10.60.30.1
+PING 10.60.30.204 (10.60.30.204) from 10.60.30.1 gns3tap0: 56(84) bytes of data.
+64 bytes from 10.60.30.204: icmp_seq=1 ttl=64 time=0.823 ms
+64 bytes from 10.60.30.204: icmp_seq=2 ttl=64 time=1.14 ms
+64 bytes from 10.60.30.204: icmp_seq=3 ttl=64 time=1.72 ms
+
+--- 10.60.30.204 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2009ms
+rtt min/avg/max/mdev = 0.823/1.229/1.722/0.372 ms
+TCP/22: SSH-2.0-ROSSSH
+10.60.30.204 lladdr 0c:cf:f7:b2:00:00 DELAY 
+10.60.30.202 lladdr 0c:17:73:54:00:00 DELAY 

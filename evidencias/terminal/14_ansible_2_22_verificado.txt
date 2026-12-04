@@ -1,0 +1,676 @@
+/tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+ansible [core 2.22.1]
+  config file = None
+  configured module search path = ['/home/harold/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /tmp/netagent-qa-tools/ansible22/ansible
+  ansible collection location = /home/harold/.ansible/collections:/usr/share/ansible/collections
+  executable location = /tmp/netagent-qa-tools/ansible22/bin/ansible
+  python version = 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] (/home/harold/Descargas/Proyecto_2_redes/.venv/bin/python)
+  jinja version = 3.1.6
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
+/tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+> FILTER ansible.builtin.register_secret (/tmp/netagent-qa-tools/ansible22/ansible/plugins/filter/register_secret.yml)
+
+  Registers the input value with Ansible's secret masker so that it is
+  redacted from output that Ansible masks, such as display output, and
+  module logging.
+  Registration is non-destructive; the value is returned unchanged so
+  it can still be used by its true value, for example by registering
+  it inline while assigning it to a variable.
+  Only string values can be registered, other types will raise an
+  error.
+FFFFFF..F..FF...                                             [100%]
+=================================== FAILURES ===================================
+_______________ PruebaConsultaBloqueo.test_accion_no_coincidente _______________
+tests/test_ansible_consultar_bloqueo.py:87: in test_accion_no_coincidente
+    resultado = self.procesar([s.replace('NETAGENT_PROP|action|drop', 'NETAGENT_PROP|action|accept') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+______________________ PruebaConsultaBloqueo.test_ausente ______________________
+tests/test_ansible_consultar_bloqueo.py:46: in test_ausente
+    resultado = self.procesar([])
+                ^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+___________________ PruebaConsultaBloqueo.test_deshabilitada ___________________
+tests/test_ansible_consultar_bloqueo.py:75: in test_deshabilitada
+    resultado = self.procesar([s.replace('|false', '|true') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_______________ PruebaConsultaBloqueo.test_eco_con_bloque_vacio ________________
+tests/test_ansible_consultar_bloqueo.py:120: in test_eco_con_bloque_vacio
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_________ PruebaConsultaBloqueo.test_eco_fragmentado_antes_del_bloque __________
+tests/test_ansible_consultar_bloqueo.py:108: in test_eco_fragmentado_antes_del_bloque
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_______________ PruebaConsultaBloqueo.test_existente_habilitada ________________
+tests/test_ansible_consultar_bloqueo.py:69: in test_existente_habilitada
+    resultado = self.procesar(self.regla_v2())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+__________________ PruebaConsultaBloqueo.test_no_coincidente ___________________
+tests/test_ansible_consultar_bloqueo.py:81: in test_no_coincidente
+    resultado = self.procesar([s.replace('192.168.10.50/32', '192.168.10.60') for s in self.regla_v2()])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+___ PruebaConsultaBloqueo.test_redaccion_real_preserva_alias_y_dato_interno ____
+tests/test_ansible_consultar_bloqueo.py:54: in test_redaccion_real_preserva_alias_y_dato_interno
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_______________ PruebaConsultaBloqueo.test_regla_completa_valida _______________
+tests/test_ansible_consultar_bloqueo.py:144: in test_regla_completa_valida
+    r = self.procesar(self.regla_v2([('dynamic', 'false'), ('invalid', 'no')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='protocol') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='dst-port') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='in-interface') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='src-address-list') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+_ PruebaConsultaBloqueo.test_restricciones_adicionales_bloquean_administracion (campo='connection-state') _
+tests/test_ansible_consultar_bloqueo.py:151: in test_restricciones_adicionales_bloquean_administracion
+    r = self.procesar(self.regla_v2([(campo, 'tcp')]))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_ansible_consultar_bloqueo.py:36: in procesar
+    self.assertEqual(proceso.returncode, 0, proceso.stderr + proceso.stdout)
+E   AssertionError: 250 != 0 : /tmp/netagent-qa-tools/ansible22/ansible/_internal/_ssh/_ssh_agent.py:17: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+E     from cryptography.hazmat.primitives.asymmetric.dsa import (
+E   [ERROR]: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 675, in cli_executor
+E       exit_code = cli.run()
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/playbook.py", line 148, in run
+E       pbex = PlaybookExecutor(playbooks=context.CLIARGS['args'], inventory=inventory,
+E                               variable_manager=variable_manager, loader=loader,
+E                               passwords=passwords)
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/playbook_executor.py", line 59, in __init__
+E       self._tqm = TaskQueueManager(
+E                   ~~~~~~~~~~~~~~~~^
+E           inventory=inventory,
+E           ^^^^^^^^^^^^^^^^^^^^
+E       ...<3 lines>...
+E           forks=context.CLIARGS.get('forks'),
+E           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       )
+E       ^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/executor/task_queue_manager.py", line 197, in __init__
+E       _rpc_host.LocalManager.shared_instance()  # ensure the RPC host is available
+E       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 113, in shared_instance
+E       instance.start()
+E       ~~~~~~~~~~~~~~^^
+E     File "/usr/lib/python3.14/multiprocessing/managers.py", line 566, in start
+E       self._process.start()
+E       ~~~~~~~~~~~~~~~~~~~^^
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/_internal/_rpc_host.py", line 51, in start
+E       raise TimeoutError("Local RPC server did not start.")
+E   TimeoutError: Local RPC server did not start.
+E   
+E   The above exception was the direct cause of the following exception:
+E   
+E   Traceback (most recent call last):
+E     File "/tmp/netagent-qa-tools/ansible22/ansible/cli/__init__.py", line 684, in cli_executor
+E       raise AnsibleError("Unexpected Exception, this is probably a bug.") from ex
+E   ansible.errors.AnsibleError: Unexpected Exception, this is probably a bug: Local RPC server did not start.
+=========================== short test summary info ============================
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_accion_no_coincidente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_ausente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_deshabilitada
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_eco_con_bloque_vacio
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_eco_fragmentado_antes_del_bloque
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_existente_habilitada
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_no_coincidente
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_redaccion_real_preserva_alias_y_dato_interno
+FAILED tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_regla_completa_valida
+SUBFAILED(campo='protocol') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='dst-port') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='in-interface') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='src-address-list') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+SUBFAILED(campo='connection-state') tests/test_ansible_consultar_bloqueo.py::PruebaConsultaBloqueo::test_restricciones_adicionales_bloquean_administracion
+14 failed, 7 passed, 7 subtests passed in 139.41s (0:02:19)

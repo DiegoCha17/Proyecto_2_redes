@@ -104,6 +104,18 @@ class PruebaParserRouterOS(unittest.TestCase):
             {**interfaz, "ip": ""} for interfaz in INTERFACES_R1_ESPERADAS
         ])
 
+    def test_distingue_banderas_combinadas_de_puertos_del_bridge(self):
+        salida = """\
+Flags: X - DISABLED, R - RUNNING; S - SLAVE
+ 0 RS name="ether2" type="ether"
+ 1  S name="ether3" type="ether"
+ 2 XS name="ether4" type="ether"
+"""
+        self.assertEqual(
+            [(i["nombre"], i["estado"]) for i in parsear_interfaces(salida)],
+            [("ether2", "running"), ("ether3", "down"), ("ether4", "disabled")],
+        )
+
     def test_parsea_interfaces_routeros_6_sin_banderas(self):
         interfaces = parsear_interfaces(SALIDA_INTERFACES_SW1)
         self.assertEqual(

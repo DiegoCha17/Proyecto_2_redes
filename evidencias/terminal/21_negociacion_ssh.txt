@@ -1,0 +1,4 @@
+R1 10.60.30.202 por gns3tap0: SSH-2.0-ROSSSH · negociación SSH completa
+  Clave de host ssh-rsa · SHA256:fB5Kl5zt/+CsDcHx4xMrNfJ5pYElHj4WCCp2jrnAqHg · cifrado aes128-ctr
+SW1 10.60.30.204 por gns3tap0: SSH-2.0-ROSSSH · negociación SSH completa
+  Clave de host ssh-rsa · SHA256:vDWxVFNpMwQGf2gw8jhYe7mFqSf0wT/lvwd/jftdjug · cifrado aes128-ctr

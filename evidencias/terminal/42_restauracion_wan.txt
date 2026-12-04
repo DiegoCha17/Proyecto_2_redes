@@ -1,0 +1,9 @@
+Servidor-WAN · retirada de IPv4 y ruta temporal
+fin-qa
+__QA_WAN_RETORNO__
+
+Verificación por una nueva conexión a consola
+ip -4 addr show dev eth0; ip route show; echo __QA_WAN_LECTURA__
+__QA_WAN_LECTURA__
+/ # 
+/ #

@@ -1,0 +1,4 @@
+2026-12-03T11:17:26-06:00
+Credenciales de ambos equipos cargadas en memoria mediante el lanzador Vault.
+R1 10.60.30.202: SSH autenticado por gns3tap0, huella verificada e identidad R1-MikroTik.
+SW1 10.60.30.204: SSH autenticado por gns3tap0, huella verificada e identidad SW1-MikroTik.

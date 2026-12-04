@@ -1,0 +1,42 @@
+2026-12-02T20:43:12-06:00
+========================================================================
+Verificación de entorno - NetAgent-IA (P2, Grupo 6)
+========================================================================
+[OK   ] Python: 3.14.4 (/home/harold/Descargas/Proyecto_2_redes/.venv/bin/python)
+[OK   ] Dependencia netmiko: versión 4.8.0
+[OK   ] Dependencia openai: versión 2.24.0
+[OK   ] Dependencia python-dotenv: versión 1.2.2
+[OK   ] Dependencia PyYAML: versión 6.0.3
+[OK   ] Ansible: ansible [core 2.20.1]
+[OK   ] Colección ansible.netcommon: instalada
+[OK   ] Colección community.routeros: instalada
+[AVISO] Archivo .env: no existe; copie .env.example a .env y complete las credenciales
+[OK   ] Inventario dispositivos.yml: 2 dispositivos: R1=10.60.30.202, SW1=10.60.30.204
+[OK   ] Política de bloqueo: 1 red(es) autorizada(s), 5 IP(s) protegida(s)
+[AVISO] Credenciales y API key: sin configurar: NETAGENT_R1_USUARIO, NETAGENT_R1_CLAVE, NETAGENT_SW1_USUARIO, NETAGENT_SW1_CLAVE
+[OK   ] Inventario Ansible: sincronizado con el YAML
+[OK   ] Parseo del inventario: ansible-inventory lo interpreta
+[AVISO] SSH R1: 10.60.30.202:22 sin respuesta ([Errno 1] Operation not permitted); verifique que la topología GNS3 esté iniciada
+[AVISO] SSH SW1: 10.60.30.204:22 sin respuesta ([Errno 1] Operation not permitted); verifique que la topología GNS3 esté iniciada
+------------------------------------------------------------------------
+Resultado: ADVERTENCIAS (12 OK, 4 avisos, 0 fallas)
+Informe JSON: /home/harold/Descargas/Proyecto_2_redes/registros/verificacion_entorno.json
+OK: /home/harold/Descargas/Proyecto_2_redes/ansible/inventario.ini está sincronizado con config/dispositivos.yml
+@all:
+  |--@ungrouped:
+  |--@mikrotik:
+  |  |--r1
+  |  |--sw1
+
+playbook: ansible/consultar_bloqueo.yml
+
+playbook: ansible/gestionar_bloqueo.yml
+[WARNING]: Collection at '/usr/lib/python3/dist-packages/ansible/_internal/ansible_collections/ansible/_protomatter' does not have a MANIFEST.json file, nor has it galaxy.yml: cannot detect version.
+ansible.netcommon                        8.8.0  
+community.routeros                       3.23.0 
+ansible.netcommon                        8.2.0  
+ansible.posix                            2.1.0  
+community.routeros                       3.14.0 
+[WARNING]: ansible.builtin.register_secret was not found
+WARNING: The directory '/home/harold/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+python-debian 1.0.1+ubuntu2 requires charset-normalizer, which is not installed.
